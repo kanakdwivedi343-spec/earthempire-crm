@@ -21,7 +21,7 @@
   };
 
   const viewMeta = {
-    dashboard: { title: "Good morning, Nikhil", sub: "Saturday, 5 December · Here’s what’s happening across ERPL today" },
+    dashboard: { title: "Good morning, Manoj", sub: "Saturday, 5 December · Here’s what’s happening across ERPL today" },
     leads: { title: "Leads", sub: "386 active leads · ₹42.6 Cr pipeline value" },
     "lead-detail": { title: "Lead detail", sub: "Rohit Malhotra · Referral · Plot B-114" },
     properties: { title: "Properties", sub: D.projects[0].subtitle },
@@ -1105,7 +1105,7 @@
         D.leadTimeline.unshift({
           type: state.timelineTab === "Call log" ? "call" : state.timelineTab === "WhatsApp" ? "wa" : "note",
           iconBg: "#FBF3DD", iconColor: "#A8761B",
-          title: `${state.timelineTab} added`, by: "by Nikhil A.", when: "Just now", body: val
+          title: `${state.timelineTab} added`, by: "by Manoj A.", when: "Just now", body: val
         });
         showToast(`${state.timelineTab} saved to timeline`);
         render();
